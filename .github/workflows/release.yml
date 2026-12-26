@@ -32,23 +32,18 @@ jobs:
           name: dist
           path: dist/
 
-  # To enable PyPI Trusted Publishing (OIDC, no hardcoded tokens):
-  # 1. Configure a Trusted Publisher on pypi.org for:
-  #    owner: chandramouli2020m, repo: hmacprobe, workflow: release.yml, environment: pypi
-  # 2. Uncomment the job below and create the `pypi` GitHub environment.
-  #
-  # publish:
-  #   name: Publish to PyPI
-  #   needs: build
-  #   runs-on: ubuntu-latest
-  #   environment:
-  #     name: pypi
-  #     url: https://pypi.org/p/hmacprobe
-  #   permissions:
-  #     id-token: write
-  #   steps:
-  #     - uses: actions/download-artifact@v4
-  #       with:
-  #         name: dist
-  #         path: dist/
-  #     - uses: pypa/gh-action-pypi-publish@release/v1
+  publish:
+    name: Publish to PyPI
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/hmacprobe
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
