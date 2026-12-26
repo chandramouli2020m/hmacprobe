@@ -454,9 +454,14 @@ def serve_demo_server(
         previous_secret=previous_secret,
     )
     bound_host, bound_port = server.server_address[:2]
+    display_host = (
+        bound_host.decode("ascii", errors="replace")
+        if isinstance(bound_host, (bytes, bytearray))
+        else bound_host
+    )
     print(
         f"hmacprobe demo server ({mode}) listening on "
-        f"http://{bound_host}:{bound_port}/webhooks/<provider> "
+        f"http://{display_host}:{bound_port}/webhooks/<provider> "
         f"[secret={mask_secret(secret)}]",
         flush=True,
     )
