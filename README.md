@@ -11,7 +11,7 @@ Black-box webhook signature, tampering, and replay-protection conformance tester
 
 ### 1. How to Download & Install
 
-![How to Download and Install hmacprobe](docs/images/how-to-download.svg)
+![How to Download and Install hmacprobe](https://raw.githubusercontent.com/chandramouli2020m/hmacprobe/main/docs/images/how-to-download.svg)
 
 - **Option 1 — Git clone (recommended):**
   ```bash
@@ -29,7 +29,7 @@ Verify the install with `hmacprobe --version` (prints `hmacprobe 1.0.0`) and `hm
 
 ### 2. How to Use
 
-![How to Use hmacprobe Step by Step](docs/images/how-to-use.svg)
+![How to Use hmacprobe Step by Step](https://raw.githubusercontent.com/chandramouli2020m/hmacprobe/main/docs/images/how-to-use.svg)
 
 ## 30-Second Quickstart
 
@@ -174,8 +174,8 @@ jobs:
 
 Copy-paste verification snippets are available in:
 
-- [examples/fastapi_webhook.py](examples/fastapi_webhook.py)
-- [examples/django_webhook.py](examples/django_webhook.py)
+- [examples/fastapi_webhook.py](https://github.com/chandramouli2020m/hmacprobe/blob/main/examples/fastapi_webhook.py)
+- [examples/django_webhook.py](https://github.com/chandramouli2020m/hmacprobe/blob/main/examples/django_webhook.py)
 
 ## Roadmap
 
@@ -186,4 +186,4 @@ Copy-paste verification snippets are available in:
 
 ## License
 
-MIT License — Copyright (c) 2026 Chandra Mouli K A. See [LICENSE](LICENSE).
+MIT License — Copyright (c) 2026 Chandra Mouli K A. See [LICENSE](https://github.com/chandramouli2020m/hmacprobe/blob/main/LICENSE).
