@@ -1,0 +1,93 @@
+name: "hmacprobe Webhook Conformance"
+description: "Run black-box webhook signature, tampering, and replay-protection conformance checks."
+author: "Chandra Mouli K A"
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  url:
+    description: "Target webhook endpoint URL (loopback by default unless allow-remote is true)."
+    required: true
+  provider:
+    description: "Webhook provider preset (generic-hmac, stripe, github, shopify, razorpay)."
+    required: false
+    default: "generic-hmac"
+  secret:
+    description: "Webhook signing secret (passed via environment variable; never echoed)."
+    required: true
+  previous-secret:
+    description: "Optional previous signing secret to verify key rotation."
+    required: false
+    default: ""
+  format:
+    description: "Output format: table, json, or sarif."
+    required: false
+    default: "table"
+  output:
+    description: "Optional file path to write the rendered report."
+    required: false
+    default: ""
+  fail-on-warn:
+    description: "Fail the step when any WARN finding is reported."
+    required: false
+    default: "false"
+  allow-remote:
+    description: "Allow non-loopback target URLs (use only on explicitly authorized staging endpoints)."
+    required: false
+    default: "false"
+  timeout:
+    description: "Per-request timeout in seconds."
+    required: false
+    default: "10.0"
+  python-version:
+    description: "Python version to install hmacprobe with."
+    required: false
+    default: "3.12"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+
+    - name: Install hmacprobe
+      shell: bash
+      run: python -m pip install --upgrade "${{ github.action_path }}"
+
+    - name: Run hmacprobe
+      shell: bash
+      env:
+        HMACPROBE_SECRET: ${{ inputs.secret }}
+        HMACPROBE_PREVIOUS_SECRET: ${{ inputs.previous-secret }}
+        INPUT_URL: ${{ inputs.url }}
+        INPUT_PROVIDER: ${{ inputs.provider }}
+        INPUT_FORMAT: ${{ inputs.format }}
+        INPUT_OUTPUT: ${{ inputs.output }}
+        INPUT_FAIL_ON_WARN: ${{ inputs.fail-on-warn }}
+        INPUT_ALLOW_REMOTE: ${{ inputs.allow-remote }}
+        INPUT_TIMEOUT: ${{ inputs.timeout }}
+      run: |
+        args=(
+          test
+          --url "$INPUT_URL"
+          --provider "$INPUT_PROVIDER"
+          --secret-env HMACPROBE_SECRET
+          --format "$INPUT_FORMAT"
+          --timeout "$INPUT_TIMEOUT"
+        )
+        if [[ -n "$HMACPROBE_PREVIOUS_SECRET" ]]; then
+          args+=(--previous-secret-env HMACPROBE_PREVIOUS_SECRET)
+        fi
+        if [[ -n "$INPUT_OUTPUT" ]]; then
+          args+=(--output "$INPUT_OUTPUT")
+        fi
+        if [[ "$INPUT_FAIL_ON_WARN" == "true" ]]; then
+          args+=(--fail-on-warn)
+        fi
+        if [[ "$INPUT_ALLOW_REMOTE" == "true" ]]; then
+          args+=(--allow-remote)
+        fi
+        hmacprobe "${args[@]}"

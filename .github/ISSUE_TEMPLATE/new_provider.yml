@@ -1,0 +1,32 @@
+name: New Provider Preset
+description: Request support for another webhook signing specification.
+title: "[provider]: "
+labels: ["enhancement", "provider"]
+body:
+  - type: input
+    id: provider-name
+    attributes:
+      label: Provider name
+      placeholder: "e.g., slack, twilio, linear"
+    validations:
+      required: true
+  - type: input
+    id: signature-header
+    attributes:
+      label: Signature header name(s)
+      placeholder: "e.g., X-Slack-Signature, X-Slack-Request-Timestamp"
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: Signing specification & official documentation link
+      description: Include signed payload format, hash algorithm, encoding (hex/base64), timestamp format, and replay tolerance window.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to submit a PR implementing this preset and tests.

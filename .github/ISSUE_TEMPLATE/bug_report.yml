@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a defect in hmacprobe.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly. Do NOT paste real signing secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Minimal command or snippet (preferably using `hmacprobe demo-server`).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "hmacprobe 0.1.0, Python 3.12, Windows 11 / Ubuntu 24.04"
+    validations:
+      required: true
