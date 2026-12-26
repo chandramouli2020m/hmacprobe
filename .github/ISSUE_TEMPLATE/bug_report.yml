@@ -27,6 +27,6 @@ body:
     id: environment
     attributes:
       label: Environment
-      placeholder: "hmacprobe 0.1.0, Python 3.12, Windows 11 / Ubuntu 24.04"
+      placeholder: "hmacprobe 1.0.0, Python 3.12, Windows 11 / Ubuntu 24.04"
     validations:
       required: true

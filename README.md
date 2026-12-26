@@ -111,7 +111,7 @@ hmacprobe demo-server [--mode hardened|vulnerable] [--host 127.0.0.1] [--port 80
 ```json
 {
   "tool": "hmacprobe",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "target": "http://127.0.0.1:8000/webhooks/stripe",
   "provider": "stripe",
   "summary": { "passed": 6, "failed": 3, "warned": 1, "skipped": 0 },
@@ -140,7 +140,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run hmacprobe against local service
-        uses: chandramouli2020m/hmacprobe@v0.1.0
+        uses: chandramouli2020m/hmacprobe@v1.0.0
         with:
           url: http://127.0.0.1:8000/webhooks/stripe
           provider: stripe

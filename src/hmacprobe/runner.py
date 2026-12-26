@@ -17,7 +17,7 @@ from hmacprobe.security import is_loopback_host, redact_secrets, validate_target
 
 MAX_RESPONSE_BYTES = 65_536
 DEFAULT_TIMEOUT_SECONDS = 10.0
-USER_AGENT = "hmacprobe/0.1.0"
+USER_AGENT = "hmacprobe/1.0.0"
 
 
 class _NoRedirectHandler(urllib.request.HTTPRedirectHandler):

@@ -66,7 +66,7 @@ def test_cli_json_schema_and_exit_codes_hardened(capsys: pytest.CaptureFixture[s
         assert SECRET not in out
         doc = json.loads(out)
         assert doc["tool"] == "hmacprobe"
-        assert doc["version"] == "0.1.0"
+        assert doc["version"] == "1.0.0"
         assert doc["target"] == url
         assert doc["provider"] == "stripe"
         assert doc["summary"]["failed"] == 0

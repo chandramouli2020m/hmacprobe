@@ -14,7 +14,7 @@ from hmacprobe.providers import get_provider, list_providers
 from hmacprobe.reporters import format_json, format_sarif, format_table
 from hmacprobe.security import mask_secret, validate_target_url
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "ConfigError",

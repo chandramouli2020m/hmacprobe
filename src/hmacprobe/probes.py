@@ -14,7 +14,7 @@ from hmacprobe.runner import DEFAULT_TIMEOUT_SECONDS, send_webhook_request
 from hmacprobe.security import redact_secrets, sanitize_url_for_display, validate_target_url
 
 TOOL_NAME = "hmacprobe"
-TOOL_VERSION = "0.1.0"
+TOOL_VERSION = "1.0.0"
 DEFAULT_SKEW_SECONDS = 900  # 15 minutes
 
 _DEDUP_HEADER_NAMES = (
