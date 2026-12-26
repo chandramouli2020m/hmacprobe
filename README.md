@@ -7,15 +7,31 @@ Black-box webhook signature, tampering, and replay-protection conformance tester
 - Loopback-safe by default (`127.0.0.1`, `localhost`, `::1`), redirect blocking, and automatic secret masking (`***`)
 - Outputs concise terminal tables (`NO_COLOR`-aware), structured JSON, and SARIF 2.1.0 for GitHub Code Scanning
 
+## Visual Guide: How to Download & Use
+
+### 1. How to Download & Install
+
+![How to Download and Install hmacprobe](docs/images/how-to-download.svg)
+
+- **Option 1 — Git clone (recommended):**
+  ```bash
+  git clone https://github.com/chandramouli2020m/hmacprobe.git
+  cd hmacprobe
+  pip install -e ".[dev]"
+  ```
+- **Option 2 — Download ZIP (no Git needed):** Click the green **`<> Code`** button above → **Download ZIP**, extract it, open a terminal inside `hmacprobe-main`, and run `pip install .`.
+- **Option 3 — Install directly from the `v1.0.0` release tag:**
+  ```bash
+  pip install git+https://github.com/chandramouli2020m/hmacprobe.git@v1.0.0
+  ```
+
+Verify the install with `hmacprobe --version` (prints `hmacprobe 1.0.0`) and `hmacprobe providers`.
+
+### 2. How to Use
+
+![How to Use hmacprobe Step by Step](docs/images/how-to-use.svg)
+
 ## 30-Second Quickstart
-
-Install locally (or from PyPI once published):
-
-```bash
-pip install hmacprobe
-# or from source
-pip install -e ".[dev]"
-```
 
 Start the built-in **vulnerable** demo server in one terminal:
 

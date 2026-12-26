@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="title desc">
+  <title id="title">How to Download and Install hmacprobe</title>
+  <desc>Three ways to download and install hmacprobe: Git clone, GitHub Download ZIP or Releases, and pip install.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="470" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="468.5" rx="15.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="5" rx="2.5" fill="url(#accentBar)"/>
+
+  <!-- Header -->
+  <text x="40" y="50" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700">How to Download &amp; Install hmacprobe</text>
+  <text x="40" y="76" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Choose any method below — Python 3.11+ required · Zero runtime dependencies · MIT License</text>
+
+  <!-- Option 1: Git Clone (Recommended) -->
+  <rect x="40" y="102" width="880" height="106" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="60" y="120" width="32" height="32" rx="8" fill="#1f6feb"/>
+  <text x="76" y="142" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">1</text>
+  <text x="106" y="135" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Clone from GitHub</text>
+  <rect x="262" y="119" width="110" height="22" rx="11" fill="#1b3a28" stroke="#2ea043" stroke-width="1"/>
+  <text x="317" y="134" text-anchor="middle" fill="#3fb950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">RECOMMENDED</text>
+  <text x="106" y="155" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Best for developers — includes demo server, FastAPI/Django examples, and test suite.</text>
+  <rect x="106" y="166" width="790" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="120" y="185" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">$ git clone https://github.com/chandramouli2020m/hmacprobe.git &amp;&amp; cd hmacprobe &amp;&amp; pip install -e ".[dev]"</text>
+
+  <!-- Option 2: Download ZIP or Release -->
+  <rect x="40" y="224" width="428" height="156" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="60" y="244" width="32" height="32" rx="8" fill="#238636"/>
+  <text x="76" y="266" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">2</text>
+  <text x="106" y="259" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Download ZIP (No Git Needed)</text>
+  <text x="106" y="279" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">From the repo page above:</text>
+
+  <!-- Mini UI mock button -->
+  <rect x="60" y="294" width="388" height="68" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="76" y="308" width="90" height="28" rx="6" fill="#238636"/>
+  <text x="121" y="326" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">&lt;/&gt; Code ▾</text>
+  <path d="M174 322 L198 322" stroke="#58a6ff" stroke-width="2"/>
+  <polygon points="196,317 206,322 196,327" fill="#58a6ff"/>
+  <rect x="212" y="308" width="122" height="28" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
+  <text x="273" y="326" text-anchor="middle" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Download ZIP</text>
+  <text x="76" y="352" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Unzip  →  cd hmacprobe-main  →  pip install .</text>
+
+  <!-- Option 3: GitHub Releases / Direct wheel -->
+  <rect x="492" y="224" width="428" height="156" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="512" y="244" width="32" height="32" rx="8" fill="#8957e5"/>
+  <text x="528" y="266" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">3</text>
+  <text x="558" y="259" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Install Directly from Git Tag</text>
+  <text x="558" y="279" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">One command to install v1.0.0 directly via pip:</text>
+
+  <rect x="512" y="294" width="388" height="68" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="526" y="319" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">$ pip install git+https://github.com/</text>
+  <text x="540" y="336" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">chandramouli2020m/hmacprobe.git@v1.0.0</text>
+  <text x="526" y="355" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Or download source archive from Releases → v1.0.0</text>
+
+  <!-- Verify footer bar -->
+  <rect x="40" y="398" width="880" height="48" rx="10" fill="#161b22" stroke="#2ea043" stroke-width="1.2"/>
+  <circle cx="66" cy="422" r="10" fill="#238636"/>
+  <path d="M61 422 L64.5 425.5 L71.5 418.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="86" y="427" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Verify installation:</text>
+  <text x="228" y="427" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">hmacprobe --version</text>
+  <text x="410" y="427" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">→</text>
+  <text x="434" y="427" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">hmacprobe 1.0.0</text>
+  <text x="615" y="427" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">|   hmacprobe providers</text>
+</svg>
